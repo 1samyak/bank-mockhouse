@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bank-mockhouse"
+version = "0.1.0"
+description = "Deterministic fictional bank payment-consent state machine for integrator tests"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["fintech", "payments", "sandbox", "testing"]
+
+[project.scripts]
+bank-mockhouse = "bank_mockhouse.cli:main"
+
+[tool.setuptools]
+packages = ["bank_mockhouse"]
